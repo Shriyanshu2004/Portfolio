@@ -1,0 +1,2 @@
+Place your resume PDF here as "resume.pdf"
+Path: Portfolio/public/resume.pdf
