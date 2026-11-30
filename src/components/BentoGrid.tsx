@@ -61,7 +61,7 @@ function Card({ children, style, glowColor = '#7c3aed', className = '', onClick 
 }
 
 // ── Typewriter ───────────────────────────────────────────────────────────────
-const ROLES = ['CS & AI Undergraduate', 'Python Developer', 'AI / ML Enthusiast', 'Full-Stack Builder', 'LLM Explorer']
+const ROLES = ['AI Engineer', 'Generative AI Developer', 'Agentic AI Developer', 'Python Developer']
 function TypeWriter() {
   const ref = useRef<HTMLSpanElement>(null)
   useEffect(() => {
@@ -127,13 +127,12 @@ function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 export default function BentoGrid() {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-60px' })
-  const [copied, setCopied] = useState(false)
   const [activeProject, setActiveProject] = useState(0)
 
   const PROJECTS = [
-    { title: 'Multi-Agent Research Intelligence', emoji: '🤖', color: '#7c3aed', status: 'LIVE', link: 'https://multi-agent-workflow-mu.vercel.app', tech: ['CrewAI','FastAPI','Next.js','TypeScript','Groq'], desc: '3 AI agents that research, synthesize, and write executive briefings with live thought streaming.' },
-    { title: 'EssayScore AI', emoji: '📝', color: '#a3e635', status: 'BUILT', link: null, tech: ['Python','FastAPI','React','NLP'], desc: 'NLP platform that auto-scores essays and gives students actionable improvement feedback.' },
-    { title: 'Svarachandas', emoji: '🎵', color: '#f472b6', status: 'BUILT', link: null, tech: ['Python','Streamlit','gTTS','librosa'], desc: 'AI Sanskrit chant generator with syllable classification and audio synthesis.' },
+    { title: 'SwasthyaVanni', emoji: '🩺', color: '#a3e635', status: 'TOP 8', link: null, tech: ['Python','CustomTkinter','Dwani.ai','gTTS','PIL'], desc: 'A bilingual English/Kannada voice-first healthcare assistant with appointment booking, rescheduling, cancellation, SOS support, and symptom-based doctor discovery.' },
+    { title: 'Multi-Agent Workflow Application', emoji: '🤖', color: '#7c3aed', status: 'LIVE', link: 'https://multi-agent-workflow-mu.vercel.app', tech: ['AI Agents','Backend Integration','Vercel'], desc: 'A live, publicly deployed multi-agent workflow application with integrated AI components and a production backend.' },
+    { title: 'AI/ML Practical Implementations', emoji: '🧠', color: '#f472b6', status: 'BUILT', link: null, tech: ['Python','Transformers','Detoxify','Jupyter'], desc: 'Pretrained-model image classification with confidence evaluation and human-verification experiments, plus toxicity detection using Detoxify.' },
   ]
 
   const p = PROJECTS[activeProject]
@@ -164,8 +163,8 @@ export default function BentoGrid() {
                 <motion.span animate={{ opacity: [1,0] }} transition={{ duration: 0.5, repeat: Infinity }} style={{ color: '#a3e635' }}>_</motion.span>
               </div>
               <p style={{ fontSize: 14, color: '#475569', lineHeight: 1.8, marginBottom: 28, maxWidth: 420 }}>
-                3rd year B.Tech <strong style={{ color: '#a78bfa' }}>CS & AI</strong> student at Chanakya University, Bangalore.
-                I build real AI projects — NLP tools, multi-agent systems, voice apps — end to end.
+                Computer Science and AI undergraduate building <strong style={{ color: '#a78bfa' }}>LLM-powered applications</strong>,
+                voice-first AI, retrieval systems, and reliable Python backends.
               </p>
               <div style={{ display: 'flex', gap: 10 }}>
                 <motion.button whileHover={{ scale: 1.05, boxShadow: '0 0 28px rgba(124,58,237,0.5)' }} whileTap={{ scale: 0.96 }}
@@ -195,9 +194,9 @@ export default function BentoGrid() {
             </Suspense>
             {/* Labels over 3D */}
             {[
-              { t: 'CrewAI', s: { top: 14, right: 14 }, c: '#7c3aed' },
+              { t: 'Agentic AI', s: { top: 14, right: 14 }, c: '#7c3aed' },
               { t: 'Python', s: { bottom: 60, left: 14 }, c: '#a3e635' },
-              { t: 'Next.js', s: { bottom: 14, right: 14 }, c: '#f472b6' },
+              { t: 'Transformers', s: { bottom: 14, right: 14 }, c: '#f472b6' },
             ].map(l => (
               <motion.div key={l.t} animate={{ y: [0,-5,0] }} transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut', delay: Math.random() * 2 }}
                 style={{ position: 'absolute', ...l.s, padding: '4px 10px', borderRadius: 8, background: `${l.c}18`, border: `1px solid ${l.c}35`, fontSize: 11, color: l.c, fontWeight: 600, backdropFilter: 'blur(8px)', zIndex: 5 }}
@@ -239,10 +238,10 @@ export default function BentoGrid() {
                 <div style={{ fontSize: 11, color: '#7c3aed', fontWeight: 700, letterSpacing: 2, textTransform: 'uppercase', marginBottom: 6 }}>About Me</div>
                 <h2 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 20, fontWeight: 800, marginBottom: 12, letterSpacing: -0.5 }}>The person behind the code</h2>
                 <p style={{ fontSize: 13.5, color: '#64748b', lineHeight: 1.85, marginBottom: 16 }}>
-                  I'm a <strong style={{ color: '#a78bfa' }}>3rd year B.Tech CS & AI</strong> student at Chanakya University, Bangalore (5th sem). I'm deeply into AI and ML — I explore LLMs, NLP, and multi-agent systems and pair that with full-stack web dev to ship complete projects from scratch. Looking for an <strong style={{ color: '#a3e635' }}>internship</strong> to learn from senior engineers and contribute to real AI products.
+                  I'm a <strong style={{ color: '#a78bfa' }}>3rd-year B.Tech Computer Science and Artificial Intelligence</strong> student at Chanakya University, currently in the 5th semester. I ship working Python AI applications with pretrained transformers, speech APIs, backend integration, and production deployment. I'm seeking <strong style={{ color: '#a3e635' }}>AI/ML, Generative AI, and software engineering internships</strong>.
                 </p>
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  {['📍 Bangalore','🎓 5th Sem','⚡ Python-first','🤖 AI/ML','🌐 Full-Stack'].map(t => (
+                  {['📍 Bangalore','🎓 5th Sem','⚡ Python-first','🤖 Generative AI','🔗 Agentic AI'].map(t => (
                     <span key={t} style={{ padding: '4px 10px', borderRadius: 100, background: 'rgba(124,58,237,0.08)', border: '1px solid rgba(124,58,237,0.18)', fontSize: 11, color: '#a78bfa', fontWeight: 600 }}>{t}</span>
                   ))}
                 </div>
@@ -271,10 +270,10 @@ export default function BentoGrid() {
       {/* ═══════════════════════════════ SKILLS ROW ═════════════════════════════ */}
       <div id="skills" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: 14, marginBottom: 14 }}>
         {[
-          { cat: 'Languages', icon: '{ }', color: '#7c3aed', skills: [{ n: 'Python', l: 92 }, { n: 'TypeScript', l: 72 }, { n: 'JavaScript', l: 78 }, { n: 'C', l: 60 }] },
-          { cat: 'AI / ML', icon: '🧠', color: '#a3e635', skills: [{ n: 'LLM Apps', l: 88 }, { n: 'Multi-Agent', l: 85 }, { n: 'NLP', l: 82 }, { n: 'Gen AI', l: 84 }] },
-          { cat: 'Frameworks', icon: '⚙️', color: '#f472b6', skills: [{ n: 'FastAPI', l: 85 }, { n: 'CrewAI', l: 87 }, { n: 'React', l: 78 }, { n: 'Next.js', l: 76 }] },
-          { cat: 'Tools', icon: '🛠️', color: '#22d3ee', skills: [{ n: 'NumPy/Pandas', l: 82 }, { n: 'REST APIs', l: 86 }, { n: 'Git/GitHub', l: 85 }, { n: 'Vercel', l: 80 }] },
+          { cat: 'Languages', icon: '{ }', color: '#7c3aed', skills: [{ n: 'Python', l: 92 }, { n: 'SQL', l: 78 }, { n: 'JavaScript', l: 76 }, { n: 'C', l: 65 }] },
+          { cat: 'AI / ML', icon: '🧠', color: '#a3e635', skills: [{ n: 'Transformers', l: 88 }, { n: 'NLP', l: 86 }, { n: 'Computer Vision', l: 82 }, { n: 'Model Evaluation', l: 84 }] },
+          { cat: 'Agentic AI', icon: '⚙️', color: '#f472b6', skills: [{ n: 'AI Agents', l: 88 }, { n: 'Multi-Agent', l: 87 }, { n: 'Tool Calling', l: 82 }, { n: 'Workflows', l: 85 }] },
+          { cat: 'Tools', icon: '🛠️', color: '#22d3ee', skills: [{ n: 'REST APIs', l: 86 }, { n: 'NumPy/Pandas', l: 82 }, { n: 'Git/GitHub', l: 85 }, { n: 'Vercel', l: 82 }] },
         ].map((g) => (
           <Tilt key={g.cat} intensity={10}>
             <Card glowColor={g.color} style={{ padding: '22px' }}>
@@ -295,7 +294,7 @@ export default function BentoGrid() {
         <Card glowColor="#7c3aed" style={{ padding: '20px 24px' }}>
           <div style={{ fontSize: 10, color: '#334155', letterSpacing: 2, textTransform: 'uppercase', marginBottom: 12 }}>Full Tech Stack</div>
           <div>
-            {['Python','TypeScript','React','Next.js','FastAPI','CrewAI','Streamlit','Groq','NumPy','Pandas','librosa','SciPy','gTTS','Vercel','Git','NLP','LLMs','Multi-Agent','Generative AI','REST APIs'].map((t, i) => (
+            {['Python','MERN Stack','React','Node.js','MongoDB','FastAPI','Hugging Face','Transformers','Detoxify','NumPy','Pandas','Pillow','REST APIs','Dwani.ai','gTTS','LangChain','LangGraph','MCP','RAG','Embeddings','Semantic Search','FAISS','ChromaDB','Docker','PostgreSQL','Vercel','Git','GitHub'].map((t, i) => (
               <Tag key={t} text={t} color={['#7c3aed','#a3e635','#f472b6','#22d3ee','#fb923c'][i % 5]} />
             ))}
           </div>
@@ -371,11 +370,14 @@ export default function BentoGrid() {
                 <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 18, fontWeight: 900, marginBottom: 8, letterSpacing: -0.5 }}>SwasthyaVanni</h3>
                 <p style={{ fontSize: 13, color: '#f472b6', fontWeight: 600, marginBottom: 10 }}>Voice-Enabled Healthcare Platform</p>
                 <p style={{ fontSize: 13, color: '#475569', lineHeight: 1.8, marginBottom: 14 }}>
-                  Voice-first healthcare app with regional-language support, AI doctor matching, and appointment booking. Built from scratch at the hackathon. Finished Top 8 competing across India.
+                  English/Kannada voice-first healthcare assistant built with Dwani.ai and gTTS, with appointment workflows, emergency SOS support, and doctor recommendations for the "Voice-First Innovation for Bharat" theme.
                 </p>
                 <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                  {['Voice AI','Healthcare','Regional Lang','AI Matching'].map(t => <Tag key={t} text={t} color="#fb923c" />)}
+                  {['Voice AI','Healthcare','English/Kannada','Accessibility'].map(t => <Tag key={t} text={t} color="#fb923c" />)}
                 </div>
+                <p style={{ fontSize: 11, color: '#64748b', marginTop: 12 }}>
+                  Also active in OJAS Tech Fest 2026 organizing, the Abhyana Adventure Club, and NCC Navy Wing.
+                </p>
               </div>
             </div>
           </Card>
@@ -390,17 +392,15 @@ export default function BentoGrid() {
                 Open for <span style={{ background: 'linear-gradient(90deg,#7c3aed,#a3e635)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>opportunities</span>
               </h3>
               <p style={{ fontSize: 12.5, color: '#475569', lineHeight: 1.7, marginBottom: 16 }}>
-                3rd year CS & AI student hunting for internships. I bring real shipped projects and reply fast.
+                3rd-year CS & AI undergraduate looking for internships in AI/ML, Generative AI, and software engineering.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-                <motion.a href="mailto:shriyanshudavvis@gmail.com"
+                <motion.a href="https://linkedin.com/in/shriyanshu-rout-ray-4a7a601ba"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   whileHover={{ scale: 1.03, boxShadow: '0 0 24px rgba(124,58,237,0.4)' }} whileTap={{ scale: 0.97 }}
                   style={{ padding: '10px 18px', borderRadius: 10, background: 'linear-gradient(135deg,#7c3aed,#6d28d9)', color: '#fff', fontSize: 12, fontWeight: 700, textAlign: 'center', display: 'block' }}
-                >📧 Send an Email</motion.a>
-                <motion.button onClick={() => { navigator.clipboard.writeText('shriyanshudavvis@gmail.com'); setCopied(true); setTimeout(() => setCopied(false), 2000) }}
-                  whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-                  style={{ padding: '10px 18px', borderRadius: 10, background: 'transparent', border: '1px solid rgba(163,230,53,0.2)', color: copied ? '#a3e635' : '#64748b', fontSize: 12, fontWeight: 600, cursor: 'pointer' }}
-                >{copied ? '✓ Email Copied!' : 'Copy Email'}</motion.button>
+                >Connect on LinkedIn ↗</motion.a>
               </div>
             </Card>
           </Tilt>
@@ -410,7 +410,7 @@ export default function BentoGrid() {
             {[
               { icon: '💼', label: 'LinkedIn', href: 'https://linkedin.com/in/shriyanshu-rout-ray-4a7a601ba', color: '#22d3ee' },
               { icon: '🐙', label: 'GitHub', href: 'https://github.com/Shriyanshu2004', color: '#a78bfa' },
-              { icon: '📱', label: '+91 9776867768', href: 'tel:+919776867768', color: '#a3e635' },
+              { icon: '🌐', label: 'Portfolio', href: 'https://portfolio-lemon-mu-xu0r5o9tyt.vercel.app', color: '#a3e635' },
               { icon: '📄', label: 'Resume', href: '/resume.pdf', color: '#fb923c' },
             ].map(s => (
               <Tilt key={s.label} intensity={12}>
